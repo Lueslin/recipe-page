@@ -1,0 +1,215 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root{
+    ---font1: "Outfit", sans-serif;
+    ---font2: "Young Serif", serif;
+    ---regular: 400;
+    ---semi-bold: 600;
+    ---bold: 700;
+
+    ---White: #FFFFFF;
+    ---Stone100: #F0E5D9;
+    ---Stone150: #E0DCD7;
+    ---Stone600: #5F574F;
+    ---Stone900: #302C2B;
+
+    ---Brown800: #853F32;
+    ---Rose800: #7B2849;
+    ---Rose500: #FFF7FB;
+    ---Rose50:  #FFFAFC;
+}
+
+body{
+    font-family: var(---font1);
+    background-color: var(---Stone100);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 2px;
+    flex-direction: column;
+}
+
+main {
+    width: 100%;
+    max-width: 570px;
+}
+
+.card {
+    background-color: var(---Rose50);
+    display: flex;
+    flex-direction: column;
+    justify-self: center;
+    width: 100%;
+    padding: 30px;
+    margin-top: 80px;
+    margin-bottom: 80px;
+    border-radius: 18px;
+}
+
+.omelete-image{
+    display: flex;
+    justify-content: center;
+}
+
+.omelete-image img{
+    width: 100%;
+    height: 250px;
+    border-radius: 12px;
+    object-fit: 12x;
+}
+
+h1{
+    font-family: var(---font2);
+    font-weight: var(---regular);
+    color: var(---Stone900);
+    font-size: 30px;
+    margin-top: 30px;
+}
+
+p{
+    font-size: 12px;
+    font-weight: var(---regular);
+    margin-top: 20px;
+    color: var(---Stone900);
+}
+
+.preparation-time{
+    background-color: var(---Rose500);
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    max-width: 100%;
+    width: 500px;
+    padding: 24px 30px;
+    border-radius: 11px;
+    gap: 10px;
+    margin-top: 30px;
+}
+
+.preparation-time h2{
+    font-size: 20px;
+    color: var(---Rose800)
+}
+
+.preparation-time li{
+    color: var(---Stone900);
+    font-size: 15px;
+    padding: 5px 0 5px 15px;
+}
+
+.preparation-time ul{
+    padding-left: 20px; 
+}
+
+.Ingredients{
+    margin-top: 20px;
+}
+
+.Ingredients h2{
+    font-family: var(---font2);
+    font-weight: var(---regular);
+    color: var(---Brown800);
+}
+
+.Ingredients ul{
+    margin-top: 15px;
+    padding-left: 18px;
+}
+
+.Ingredients li{
+    font-size: 15px;
+    color: var(---Stone900);
+    padding: 5px 0 5px 15px;
+}
+
+.Instructions{
+    margin-top: 20px;
+    border-top: 1px solid var(---Stone150);
+}
+
+.Instructions h2{
+    margin-top: 20px;
+    font-family: var(---font2);
+    font-weight: var(---regular);
+    color: var(---Brown800);
+}
+
+.Instructions ol{
+    margin-top: 15px;
+    padding-left: 18px;
+}
+
+.Instructions li{
+    color: var(---Stone900);
+    padding: 5px 0 5px 15px;
+    font-size: 15px;
+}
+
+.Nutrition{
+    border-top: 1px solid var(---Stone150);
+    margin-top: 20px;
+}
+
+.Nutrition h2{
+    font-family: var(---font2);
+    font-weight: var(---regular);
+    margin-top: 20px;
+    color: var(---Brown800);
+}
+
+.Nutrition p{
+    font-size: 13px;
+    color: var(---Stone900);
+    margin-top: 20px;
+}
+
+.Nutrition table{
+    margin-top: 20px;
+    border-collapse: collapse;
+    width: 100%;
+}
+
+.Nutrition td{
+    padding: 5px 0px 5px 28px;
+    font-size: 13px;
+    border-bottom: 1px solid var(---Stone150);
+}
+
+.Nutrition td strong{
+    color: var(---Brown800);
+}
+
+.Nutrition tr:last-child td {
+    border-bottom: none;
+    width: 50%;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 0;
+    }
+
+    .card {
+        margin-top: 0;
+        margin-bottom: 0;
+        border-radius: 0;
+        padding: 32px;
+    }
+
+    .omelete-image {
+        width: auto;
+        margin: -32px -32px 0 -32px;
+    }
+
+    .omelete-image img {
+        border-radius: 0;
+        height: auto;
+        aspect-ratio: 2 / 1;
+
+    }
+}

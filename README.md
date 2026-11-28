@@ -19,8 +19,8 @@ This is a solution to the [Recipe page challenge on Frontend Mentor](https://www
 
 ### Screenshot
 
-![Mobile layout screenshot](./Mobile.png)
-![Desktop layout screenshot](./Pc.png)
+![Mobile layout screenshot](./assets/images/Mobile.png)
+![Desktop layout screenshot](./assets/images/Pc.png)
 
 ### Links
 
